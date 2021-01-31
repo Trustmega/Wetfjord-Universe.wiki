@@ -13,6 +13,8 @@ https://steamcommunity.com/app/320/discussions/0/2268067547765426680/
 
 ### Map voting
 
+### Admin mode
+write !admin in the ingame chat. If nothing happens check if you have cl_showpluginmessages set to 1
 
 # Managing bans:
 
