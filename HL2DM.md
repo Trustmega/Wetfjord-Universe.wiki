@@ -1,4 +1,11 @@
 # Installation instructions:
+## Base installation
+Follow instructions [here](https://developer.valvesoftware.com/wiki/SteamCMD#Linux)
+
+## Mods, plugins etc
+### Quakesounds
+
+### Map voting
 
 
 # Managing bans:
