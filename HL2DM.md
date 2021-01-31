@@ -3,6 +3,10 @@
 Follow instructions [here](https://developer.valvesoftware.com/wiki/SteamCMD#Linux)
 
 ## Mods, plugins etc
+### Install sourcemod
+[Github](https://github.com/alliedmodders/sourcemod)
+
+
 ### Quakesounds
 
 ### Map voting
