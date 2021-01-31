@@ -3,15 +3,17 @@
 Follow instructions [here](https://developer.valvesoftware.com/wiki/SteamCMD#Linux)
 
 ## Mods, plugins etc
-First: Install Metamod:source
+###First: Install Metamod:source
 [Website](https://www.sourcemm.net/)
+
 [Wiki](https://wiki.alliedmods.net/Metamod:Source)
 
-Second: Install sourcemod
+###Second: Install sourcemod
 [Github](https://github.com/alliedmodders/sourcemod)
+
 [Install instructions](https://wiki.alliedmods.net/Installing_SourceMod)
 
-Third: install quakesounds
+###Third: install quakesounds
 [Link to forum thread with downloads](https://forums.alliedmods.net/showthread.php?t=224316)
 
 I have also downloaded the files to the shared drive folder "Wetfjord" in case they disappear from the net.
@@ -23,8 +25,8 @@ Compile the plugin using "Get Plugin", place this in '<game>/addons/sourcemod/pl
 Note to self: How do i compile using "Get Plugin"?
 
 Fourth: map voting
-`mv /steam/hl2dm/hl2mp/addons/sourcemod/plugins/disabled/mapchooser.smx /steam/hl2dm/hl2mp/addons/sourcemod/plugins/`
-`mv /steam/hl2dm/hl2mp/addons/sourcemod/plugins/disabled/rockthevote.smx /steam/hl2dm/hl2mp/addons/sourcemod/plugins/`
+`mv /steam/hl2dm/hl2mp/addons/sourcemod/plugins/disabled/mapchooser.smx /steam/hl2dm/hl2mp/addons/sourcemod/plugins/
+mv /steam/hl2dm/hl2mp/addons/sourcemod/plugins/disabled/rockthevote.smx /steam/hl2dm/hl2mp/addons/sourcemod/plugins/`
 
 Edit `/steam/hl2dm/hl2mp/cfg/mapcycle.txt` and add a newline for every map you want to have in the cycle. Only maps in the cycle can be voted on!
 
