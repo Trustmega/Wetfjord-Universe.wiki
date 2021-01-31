@@ -8,6 +8,8 @@ Follow instructions [here](https://developer.valvesoftware.com/wiki/SteamCMD#Lin
 
 ### Install quakesounds
 placeholder
+https://forums.alliedmods.net/showthread.php?t=224316
+https://steamcommunity.com/app/320/discussions/0/2268067547765426680/
 
 ### Map voting
 
