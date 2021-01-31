@@ -3,6 +3,6 @@
 
 # Managing bans:
 
-1. Get the list of users currently logged in by typing **status** in the server console
-1. Ban and kick a user by doing the following command: **banid <minutes> <uniqueid> kick**. 0 minutes is a permanent ban.
-1. Write the banned list to disk by doing: **writeid**
+1. Get the list of users currently logged in by typing `status` in the server console
+1. Ban and kick a user by doing the following command: `banid <minutes> <uniqueid> kick`. 0 minutes is a permanent ban.
+1. Write the banned list to disk by doing: `writeid`
