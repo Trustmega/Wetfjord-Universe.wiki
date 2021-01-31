@@ -6,8 +6,8 @@ Follow instructions [here](https://developer.valvesoftware.com/wiki/SteamCMD#Lin
 ### Install sourcemod
 [Github](https://github.com/alliedmodders/sourcemod)
 
-
-### Quakesounds
+### Install quakesounds
+placeholder
 
 ### Map voting
 
