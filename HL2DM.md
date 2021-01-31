@@ -7,4 +7,4 @@
 1. Ban and kick a user by doing the following command: `banid <minutes> <uniqueid> kick`. 0 minutes is a permanent ban.
 1. Write the banned list to disk by doing: `writeid`
 
-[Source:](https://support.steampowered.com/kb_article.php?ref=7612-KIMZ-9654)
+[Source](https://support.steampowered.com/kb_article.php?ref=7612-KIMZ-9654)
